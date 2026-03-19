@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1440, initial-scale=1.0" />
+  <title>ZIU – Wyniki</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/nav_ziu_logo.svg" alt="ZIU" class="brand-icon" />
+        <span class="brand-text">ZIU</span>
+      </div>
+
+      <nav class="menu">
+        <a class="menu-pill active" href="#">WYNIKI</a>
+        <a href="#">DEKLARACJA</a>
+        <a href="#">KONTO</a>
+        <a href="#">OPŁATA</a>
+      </nav>
+
+      <div class="user-tools">
+        <span class="icon grid" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 4h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4zM4 10h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4zM4 16h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4z"/></svg>
+        </span>
+        <span class="icon theme" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20V2z"/></svg>
+        </span>
+        <span class="username">JAKKON243</span>
+        <span class="icon logout" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M10 4v3h6.59L7 16.59 8.41 18 18 8.41V15h2V4z"/><path d="M4 5h6v2H6v10h4v2H4z"/></svg>
+        </span>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="left-col">
+        <h1>Egzamin ósmoklasisty</h1>
+        <div class="breadcrumb">ZIU <span>/</span> WYNIKI <span>/</span> EGZAMIN ÓSMOKLASISTY</div>
+
+        <div class="meta-block">
+          <p class="meta-title">EGZAMIN ÓSMOKLASISTY - MAJ 2021</p>
+          <p class="meta-subtitle">RODZAJ DEKLARACJI: EGZAMIN ÓSMOKLASISTY</p>
+        </div>
+
+        <div class="results-list">
+          <div class="result-card">
+            <span class="subject">Język polski</span>
+            <span class="score">53%</span>
+          </div>
+          <div class="result-card">
+            <span class="subject">Matematyka</span>
+            <span class="score">28%</span>
+          </div>
+          <div class="result-card">
+            <span class="subject">Język angielski</span>
+            <span class="score">40%</span>
+          </div>
+        </div>
+
+        <a class="print-link" href="#" onclick="window.print(); return false;">
+          <span>WYDRUKUJ INFORMACJĘ O WYNIKACH</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v4H7zm10 6h1a3 3 0 0 1 3 3v5h-4v4H7v-4H3v-5a3 3 0 0 1 3-3h1v3h10zm-2 10v-5H9v5zm2-6V9H7v4z"/></svg>
+        </a>
+      </section>
+
+      <section class="right-col">
+        <img src="assets/wk-side-image.svg" alt="Ilustracja" class="hero-illustration" />
+      </section>
+    </main>
+  </div>
+</body>
+</html>
